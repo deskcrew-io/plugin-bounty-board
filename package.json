@@ -49,10 +49,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/webmilmind1/plugin-bounty-board.git"
+    "url": "git+https://github.com/deskcrew-io/plugin-bounty-board.git"
   },
   "bugs": {
-    "url": "https://github.com/webmilmind1/plugin-bounty-board/issues"
+    "url": "https://github.com/deskcrew-io/plugin-bounty-board/issues"
   },
   "publishConfig": {
     "access": "public"
